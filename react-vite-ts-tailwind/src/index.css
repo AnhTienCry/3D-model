@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Màu nền xám nhạt khớp design */
+    @apply bg-[#F5F5F5] text-text-primary;
+  }
+}
+
+/* Tùy chỉnh thanh cuộn (Scrollbar) cho đẹp nếu muốn */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E0E0E0;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #BDBDBD;
+}
